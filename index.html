@@ -20,7 +20,7 @@
 
     /* Impede rolagem lateral — todas as camadas */
     html { overflow-x: hidden; max-width: 100%; }
-    body { width: 100%; max-width: 100vw; position: relative; }
+    body { overflow-x: hidden; width: 100%; max-width: 100vw; position: relative; }
 
     /* Toda section é um contexto de clipping horizontal */
     section { overflow-x: hidden; }
@@ -2297,7 +2297,7 @@
   <!-- RODAPÉ MONTESITE -->
   <div id="root"></div>
   <div id="montesite-footer-badge"></div>
-  <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
+  <script src="https://api.montesite.com.br/functions/v1/get-footer-iframe"></script>
 
   <!-- WHATSAPP FLUTUANTE -->
   <a href="https://wa.me/5581994991014" class="wa-btn" target="_blank" rel="noopener noreferrer" aria-label="Falar pelo WhatsApp">
